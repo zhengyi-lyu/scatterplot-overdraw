@@ -11,7 +11,7 @@ This repository hosts an interactive literature browser for papers related to **
 ## Online Demo
 Visit the project website here:
 
-https://zhengyi-lyu.github.io/Overdrawing-Mitigation-Techniques-in-Scatterplot-Visualization/
+https://zhengyi-lyu.github.io/scatterplot-overdraw/
 
 ## Project Purpose
 
