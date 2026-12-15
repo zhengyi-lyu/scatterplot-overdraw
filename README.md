@@ -24,7 +24,7 @@ The collected literature focuses on topics such as:
 - Scatterplot overdraw and overplotting mitigation
 - Data-space methods, including random sampling, relative-density preservation sampling, relative class density preservation sampling, outlier preservation sampling, spatial separation sampling.
 - Visual-space methods, including appearance adjustment, layout adjustment, and animation.
-- Hybrid-space methods that combine data abstraction and visual abstraction, including bin aggregation, contour, color weaving, boundary construction.
+- Hybrid-space methods that combine operations in data space and visual space, with operations in both spaces essential to the method as a whole, including boundary construction, density contours, bin coloring, density plots.
 
 ## Repository Structure
 
