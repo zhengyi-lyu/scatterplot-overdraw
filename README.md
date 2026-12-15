@@ -5,7 +5,7 @@ This repository hosts an interactive literature browser for papers related to **
 ## Preview
 
 <p align="center">
-  <img src="data/homepage.png" alt="Website preview" width="900">
+  <a href="https://zhengyi-lyu.github.io/scatterplot-overdraw/"><img src="data/homepage.png" alt="Website preview" width="900"></a>
 </p>
 
 ## Online Demo
@@ -32,8 +32,9 @@ The collected literature focuses on topics such as:
 .
 ├── index.html              # Main website entry
 ├── about.html              # About page
-├── properties.js           # SurVis configuration file
+├── src/                    # Active tag configuration, bibliography and updated scripts
 ├── js/                     # JavaScript files for the SurVis interface
 ├── styles/                 # CSS stylesheets
 ├── fonts/                  # Font resources
 └── data/                   # Literature data, generated files, images
+```
